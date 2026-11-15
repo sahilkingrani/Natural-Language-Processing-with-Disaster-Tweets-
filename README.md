@@ -107,5 +107,3 @@ Python, pandas, NumPy, scikit-learn, Kaggle Notebooks.
 3. Update the data paths if needed and run all cells from top to bottom.
 
 ---
-
-*Built by Sahil as part of a hands-on Kaggle learning path in Data Science and Machine Learning.*
