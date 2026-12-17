@@ -6,7 +6,7 @@ End-to-end text classification pipeline for the Kaggle competition [Natural Lang
 
 ## Problem
 
-Given a tweet, predict whether it is about a real disaster (1) or not (0). The difficulty is context: the word "fire" appears in "forest fire near the lake" and in "this album is fire".
+Given a tweet, predict whether it is about a real disaster (1) or not (0).The difficulty is context: the word "fire" appears in "forest fire near the lake" and in "this album is fire".
 
 - **Task:** binary classification
 - **Metric:** F1 score of the disaster class (higher is better)
